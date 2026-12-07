@@ -65,7 +65,7 @@ Python · Pandas · Matplotlib
 **Kişisel Portföy Web Sitesi**  
 Python · Web Development · Admin Panel
 
-- Kişisel portföy sitesi ve dinamik içerik yönetimi için veritabanı bağlantılı admin paneli geliştirdim. Canlı site: [barankocer.com.tr](https://barankocer.com.tr)
+- Kişisel portföy sitesi ve dinamik içerik yönetimi için veritabanı bağlantılı admin paneli geliştirdim. Canlı site: [barankocer.com](https://barankocer.com)
 
 **[Mulakat RAG – Kaynaklı Ders Asistanı](https://github.com/barannkocer/mulakat-rag)**  
 Yerel RAG uygulaması: Ollama, Chroma, FastAPI ve C#/WPF masaüstü istemcisi; değerlendirme (eval) seti.
@@ -106,6 +106,6 @@ AYBÜ Teknik Bilimler MYO – Büyük Veri Analistliği Programı, “Büyük Ve
 ## İletişim
 
 - E-posta: [barankocer1@gmail.com](mailto:barankocer1@gmail.com)
-- Web sitesi: [https://barankocer.com.tr](https://barankocer.com.tr)
+- Web sitesi: [https://barankocer.com](https://barankocer.com)
 - LinkedIn: [linkedin.com/in/baran-kocer](https://www.linkedin.com/in/baran-kocer/)
 - Özgeçmiş (PDF): [cv/Baran_Kocer_CV.pdf](cv/Baran_Kocer_CV.pdf)
